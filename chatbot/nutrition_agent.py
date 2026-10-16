@@ -10,7 +10,6 @@ chroma_path = Path(__file__).parent.parent / "chroma"
 chroma_client = chromadb.PersistentClient(path=str(chroma_path))
 nutrition_db = chroma_client.get_collection(name="nutrition_db")
 
-
 @function_tool
 def calorie_lookup_tool(query: str, max_results: int = 3) -> str:
     """

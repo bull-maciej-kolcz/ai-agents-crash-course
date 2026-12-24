@@ -77,7 +77,7 @@ MarkupSafe==3.0.2
 marshmallow==3.26.1
 matplotlib-inline==0.1.7
 mccabe==0.7.0
-mcp==1.14.0
+mcp>=1.15,<2
 mdurl==0.1.2
 mmh3==5.2.0
 monotonic==1.6
